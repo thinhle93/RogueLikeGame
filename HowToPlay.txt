@@ -1,0 +1,8 @@
+WASD : Move around
+I : inventory (press i again to quit without using item)
+LeftShift + . (period) : on > tile to go down floor
+D : open inventory to drop item
+C : open/close player status
+G : pick up item
+ESCP : exit game, will auto save
+V : view messages history
